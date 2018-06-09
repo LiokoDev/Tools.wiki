@@ -14,3 +14,9 @@ Frameworks:
 
 * WinForms > C# <
 * JavaFX > Java <
+
+Plugins:
+
+* CheckStyle > IntelliJ <
+* PMD > IntelliJ <
+
