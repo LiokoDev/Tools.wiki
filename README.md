@@ -8,3 +8,9 @@ The Following are my list of tools:
 * Fusion 360 > CAD <
 * Cura > 3D Printing <
 * NSIS > Deployment <
+
+
+Frameworks:
+
+* WinForms > C# <
+* JavaFX > Java <
